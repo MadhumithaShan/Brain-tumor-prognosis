@@ -1,0 +1,25 @@
+# Brain Tumor Segmentation AI Tool - Dependencies
+# Version: 2.0.0
+# Python: 3.8-3.11 (TensorFlow Compatible)
+
+# Core ML Framework
+tensorflow==2.19.0
+
+# Data Processing
+numpy==1.26.0
+
+# Computer Vision and Medical Imaging
+opencv-python==4.8.1.78
+nibabel==5.2.0
+
+# Web Interface
+streamlit==1.47.0
+
+# Visualization
+plotly==5.18.0
+
+# Scientific Computing (for 3D visualizations)
+scipy==1.11.4
+
+# Image Processing
+Pillow==10.1.0
